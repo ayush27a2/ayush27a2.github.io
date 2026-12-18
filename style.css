@@ -766,6 +766,23 @@ h4 {
     transform: scale(1.06);
 }
 
+/* Logo images: show the whole logo instead of cropping it */
+.card-logo .card-image {
+    background: #ffffff;
+}
+
+.card-logo .card-image img {
+    object-fit: contain;
+}
+
+.modal-image-wrap.is-logo {
+    background: #ffffff;
+}
+
+.modal-image-wrap.is-logo img {
+    object-fit: contain;
+}
+
 .card-overlay {
     position: absolute;
     inset: 0;

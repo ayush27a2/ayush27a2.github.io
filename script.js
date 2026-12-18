@@ -125,6 +125,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const live = card.getAttribute("data-live") || "";
 
     modalImg.src = img;
+    modalImg.parentElement.classList.toggle("is-logo", card.classList.contains("card-logo"));
     modalImg.alt = title;
     modalTag.textContent = tag;
     modalTitle.textContent = title;
