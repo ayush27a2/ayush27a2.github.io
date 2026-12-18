@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ayush Kumar — Personal Portfolio</title>
+
+    <meta name="description"
+        content="Ayush Kumar — MCA student at PCCOE Pune who builds practical web apps with Python, Flask and SQL." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Outfit:wght@600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-brand" aria-label="Ayush Kumar home">AK</a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#achievements">Achievements</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <button id="theme-toggle" aria-label="Toggle theme" type="button">
+                    <i id="theme-icon" class="ph ph-moon"></i>
+                </button>
+
+                <button id="nav-hamburger" class="nav-hamburger" aria-label="Open menu" type="button">
+                    <i id="hamburger-icon" class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+
+        <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-grid-bg"></div>
+            <div class="hero-bg-glow"></div>
+
+            <div class="container hero-container">
+                <div class="hero-text reveal">
+                    <p class="hero-overline mono">Hello World, I'm</p>
+
+                    <h1 class="hero-name">
+                        Ayush <span class="name-accent">Kumar</span>
+                    </h1>
+
+                    <div class="hero-role" aria-live="polite">
+                        <span class="role-prefix">I'm&nbsp;</span>
+                        <span id="typed-text" class="typed-text">an MCA Student</span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+
+                    <p class="hero-bio">
+                        MCA student at Pimpri Chinchwad College of Engineering (PCCOE), Pune. I build practical web apps with Python, Flask and SQL, and I like solving real problems people actually face.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="ph ph-code"></i>
+                            View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="ph ph-paper-plane-tilt"></i>
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <a href="https://github.com/ayush27a2" class="hero-resume-link" target="_blank" rel="noopener noreferrer">
+                        <i class="ph ph-github-logo"></i>
+                        <span>github.com/ayush27a2</span>
+                    </a>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="avatar-container">
+                        <div class="avatar-glow-ring"></div>
+
+                        <div class="avatar-wrapper">
+                            <img src="profile.jpg" alt="Ayush Kumar" />
+                        </div>
+
+                        <div class="floating-badge badge-1">
+                            <i class="ph ph-graduation-cap"></i>
+                            <span>MCA &rsquo;28 &middot; PCCOE</span>
+                        </div>
+
+                        <div class="floating-badge badge-2">
+                            <i class="ph ph-briefcase"></i>
+                            <span>Open to Internships</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="scroll-line"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">From BCA to MCA, learning by building</h2>
+                    <p class="section-subtitle">
+                        A snapshot of my academic journey, what I build, and where I am heading.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <article class="about-card glass-card reveal">
+                        <div class="about-icon">
+                            <i class="ph ph-student"></i>
+                        </div>
+                        <h3>Academic Foundation</h3>
+                        <p>
+                            Completed my Bachelor of Computer Applications (BCA) at CIMAGE, where I built my base in
+                            C, C++, Python and web development.
+                        </p>
+                    </article>
+
+                    <article class="about-card glass-card reveal">
+                        <div class="about-icon">
+                            <i class="ph ph-buildings"></i>
+                        </div>
+                        <h3>Now: MCA at PCCOE Pune</h3>
+                        <p>
+                            First-year MCA student (2026–27) at Pimpri Chinchwad College of Engineering, Pune, studying
+                            Java, Python, data communication and networking, and research methodology.
+                        </p>
+                    </article>
+
+                    <article class="about-card glass-card reveal">
+                        <div class="about-icon">
+                            <i class="ph ph-lightbulb"></i>
+                        </div>
+                        <h3>Builder Mindset</h3>
+                        <p>
+                            I take an idea from a console program to a live website. CampusFind, my college lost and
+                            found system, started as a script and now runs online with a real database.
+                        </p>
+                    </article>
+
+                    <article class="about-card glass-card reveal">
+                        <div class="about-icon">
+                            <i class="ph ph-magnifying-glass"></i>
+                        </div>
+                        <h3>Research Interest</h3>
+                        <p>
+                            I enjoy digging into how software affects the real world, such as how coding choices
+                            change energy use, the topic of my research review paper.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements" class="achievements-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Achievements</span>
+                    <h2 class="section-title">Milestones that shaped my journey</h2>
+                    <p class="section-subtitle">
+                        Highlights from academics, research and certifications.
+                    </p>
+                    <div class="scroll-hint">
+                        <span>Scroll horizontally to explore</span>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cards-scroll-outer reveal">
+                <div class="cards-scroll-wrapper">
+                    <div class="cards-track">
+                        <article class="card-expandable glass-card" data-title="MCA at PCCOE Pune" data-tag="Academic"
+                            data-img="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="Moved from a BCA at CIMAGE to the MCA programme at Pimpri Chinchwad College of Engineering (PCCOE), Pune, an autonomous institute affiliated to Savitribai Phule Pune University. Currently in the first year (2026–27)."
+                            data-link="#" data-live="">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80"
+                                    alt="MCA at PCCOE Pune" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">Academic</span>
+                                <h3 class="card-title">MCA at PCCOE Pune</h3>
+                                <p class="card-desc">
+                                    Joined the MCA programme at Pimpri Chinchwad College of Engineering, Pune (2026–27).
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card-expandable glass-card" data-title="Research Review Paper" data-tag="Research"
+                            data-img="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="Wrote an IEEE-format research manuscript, “Energy-Efficient Coding Practices and Their Measurement Limits: A Systematic Review and Evidence Synthesis”, for the Research Methodologies and IPR course. It updates an earlier review of 30 studies to find which coding practices really save energy, with references managed in Mendeley."
+                            data-link="#" data-live="">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Research Review Paper" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">Research</span>
+                                <h3 class="card-title">Research Review Paper</h3>
+                                <p class="card-desc">
+                                    IEEE-format systematic review on energy-efficient coding practices and how they are measured.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card-expandable glass-card" data-title="Research Presentation" data-tag="Presentation"
+                            data-img="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="Prepared and presented “Converting Analog Signals to Digital: Techniques and Applications” for Data Communication and Networking, covering the three steps of A/D conversion, a comparison of techniques and ADC types, and recent IEEE research."
+                            data-link="#" data-live="">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Research Presentation" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">Presentation</span>
+                                <h3 class="card-title">Research Presentation</h3>
+                                <p class="card-desc">
+                                    Presented on analog-to-digital conversion techniques for Data Communication and Networking.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card-expandable glass-card" data-title="Six Certifications" data-tag="Certificates"
+                            data-img="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="Earned six certificates during graduation: C, C++ and Python from Spoken Tutorial (IIT Bombay), plus Python, Blockchain and CodeCombat certificates. All of them can be viewed on GitHub."
+                            data-link="https://github.com/ayush27a2/my-certificates" data-live="">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Six Certifications" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">Certificates</span>
+                                <h3 class="card-title">Six Certifications</h3>
+                                <p class="card-desc">
+                                    C, C++ and Python (Spoken Tutorial, IIT Bombay), plus Python, Blockchain and CodeCombat.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Projects</span>
+                    <h2 class="section-title">Selected work and hands-on builds</h2>
+                    <p class="section-subtitle">
+                        Real projects, with live demos and code on GitHub.
+                    </p>
+                    <div class="scroll-hint">
+                        <span>Scroll horizontally to explore</span>
+                        <i class="ph ph-arrow-right"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cards-scroll-outer reveal">
+                <div class="cards-scroll-wrapper">
+                    <div class="cards-track">
+                        <article class="card-expandable glass-card" data-title="CampusFind" data-tag="Python + Flask + SQLite"
+                            data-img="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="A college lost and found system. Students report lost or found items, search open reports, get similar-item suggestions and update status: Lost goes Open → Resolved, Found goes Available → Claimed → Returned. Found items store both where they were found and where to collect them. Data is saved in SQLite, and the app is live on PythonAnywhere. It grew from a console program into a full web app while keeping the same core rules."
+                            data-link="https://github.com/ayush27a2/CampusFind" data-live="https://campusfind2026.pythonanywhere.com">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=1200&q=80"
+                                    alt="CampusFind" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">Python + Flask + SQLite</span>
+                                <h3 class="card-title">CampusFind</h3>
+                                <p class="card-desc">
+                                    College lost and found web app with search, status tracking and a SQLite database. Live online.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card-expandable glass-card" data-title="Front-End Projects" data-tag="HTML + CSS + JavaScript"
+                            data-img="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="A collection of small front-end builds from my BCA days: an Amazon home page clone, a login page, a Ludo game interface and an attendance register, all hosted with GitHub Pages."
+                            data-link="https://github.com/ayush27a2/Portfolio" data-live="https://ayush27a2.github.io/Portfolio/">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1200&q=80"
+                                    alt="Front-End Projects" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">HTML + CSS + JavaScript</span>
+                                <h3 class="card-title">Front-End Projects</h3>
+                                <p class="card-desc">
+                                    Amazon clone, login page, Ludo interface and attendance register, hosted on GitHub Pages.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                        <article class="card-expandable glass-card" data-title="C & C++ Programs" data-tag="C + C++"
+                            data-img="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                            data-desc="Practice programs I wrote while learning C and C++, organised by language. Each one is a small, separate file that compiles and runs on its own."
+                            data-link="https://github.com/ayush27a2/PL_Programs" data-live="">
+                            <div class="card-image">
+                                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80"
+                                    alt="C & C++ Programs" />
+                                <div class="card-overlay">
+                                    <i class="ph ph-arrows-out"></i>
+                                </div>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-tag">C + C++</span>
+                                <h3 class="card-title">C & C++ Programs</h3>
+                                <p class="card-desc">
+                                    Practice programs in C and C++, each one small and self-contained.
+                                </p>
+                                <button class="card-expand-btn" type="button">
+                                    View Details <i class="ph ph-arrow-right"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Skills</span>
+                    <h2 class="section-title">Technologies I work with</h2>
+                    <p class="section-subtitle">
+                        What I use in my projects, and what I am learning right now.
+                    </p>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="skills-category-title">
+                        <i class="ph ph-code"></i>
+                        Programming Languages
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="skills-category-title">
+                        <i class="ph ph-brackets-curly"></i>
+                        Web Development
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">GitHub Pages</span>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="skills-category-title">
+                        <i class="ph ph-database"></i>
+                        Databases & Tools
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">SQLite</span>
+                        <span class="skill-tag">DB Browser for SQLite</span>
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">PythonAnywhere</span>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="skills-category-title">
+                        <i class="ph ph-brain"></i>
+                        Concepts
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">OOP</span>
+                        <span class="skill-tag">DBMS</span>
+                        <span class="skill-tag">Computer Networks</span>
+                        <span class="skill-tag">Research Methodology</span>
+                        <span class="skill-tag">Problem Solving</span>
+                    </div>
+                </div>
+
+                <div class="skills-category reveal">
+                    <h3 class="skills-category-title">
+                        <i class="ph ph-rocket-launch"></i>
+                        Currently Learning
+                    </h3>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Collections & Streams</span>
+                        <span class="skill-tag">Multithreading</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-tag">Contact</span>
+                    <h2 class="section-title">Let’s connect</h2>
+                    <p class="section-subtitle">
+                        Have an opportunity, a question, or just want to say hi? My inbox is open.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-form-wrapper glass-card reveal">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="contact-name">
+                                    Name <span class="required-star">*</span>
+                                </label>
+                                <input type="text" id="contact-name" name="name" placeholder="Enter your name" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email">
+                                    Email <span class="required-star">*</span>
+                                </label>
+                                <input type="email" id="contact-email" name="email" placeholder="Enter your email" />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-message">
+                                    Message <span class="required-star">*</span>
+                                </label>
+                                <textarea id="contact-message" name="message" rows="6"
+                                    placeholder="Write your message"></textarea>
+                            </div>
+
+                            <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="ph ph-paper-plane-tilt"></i>
+                                Send Message
+                            </button>
+
+                            <div id="form-success" class="form-success" style="display: none;">
+                                <i class="ph ph-check-circle"></i>
+                                <span>Thanks! Your message has been sent.</span>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="contact-info">
+                        <div class="contact-info-card glass-card reveal">
+                            <h3>Reach out directly</h3>
+                            <p>
+                                I’m always open to meaningful conversations, collaboration, and learning opportunities.
+                            </p>
+
+                            <div class="social-links">
+                                <a href="mailto:ayush27a2@gmail.com" class="social-link">
+                                    <i class="ph ph-envelope-simple"></i>
+                                    <span>Email</span>
+                                    <i class="ph ph-arrow-up-right social-arrow"></i>
+                                </a>
+
+                                <a href="https://github.com/ayush27a2" class="social-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <i class="ph ph-github-logo"></i>
+                                    <span>GitHub</span>
+                                    <i class="ph ph-arrow-up-right social-arrow"></i>
+                                </a>
+
+                                <a href="https://www.linkedin.com/in/ayush-kumar-a88985352/" class="social-link" target="_blank"
+                                    rel="noopener noreferrer">
+                                    <i class="ph ph-linkedin-logo"></i>
+                                    <span>LinkedIn</span>
+                                    <i class="ph ph-arrow-up-right social-arrow"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="quick-info-card glass-card reveal">
+                            <div class="quick-info-item">
+                                <i class="ph ph-map-pin"></i>
+                                <span>Pune, Maharashtra, India</span>
+                            </div>
+                            <div class="quick-info-item">
+                                <i class="ph ph-graduation-cap"></i>
+                                <span>MCA, PCCOE Pune (2026–28)</span>
+                            </div>
+                            <div class="quick-info-item">
+                                <i class="ph ph-briefcase"></i>
+                                <span>Open to internships and projects</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">AK</div>
+            <p class="footer-text">Ayush Kumar — Personal Portfolio</p>
+            <p class="footer-sub">MCA, PCCOE Pune · Built with HTML, CSS and JavaScript.</p>
+        </div>
+    </footer>
+
+    <div id="modal-overlay" class="modal-overlay" aria-hidden="true">
+        <div class="modal-container">
+            <button id="modal-close" class="modal-close" type="button" aria-label="Close modal">
+                <i class="ph ph-x"></i>
+            </button>
+
+            <div class="modal-inner">
+                <div class="modal-image-wrap">
+                    <img id="modal-img" src="" alt="" />
+                </div>
+
+                <div class="modal-content-wrap">
+                    <span id="modal-tag" class="card-tag modal-tag"></span>
+                    <h3 id="modal-title" class="modal-title"></h3>
+                    <p id="modal-desc" class="modal-desc"></p>
+                    <a id="modal-link" href="#" class="btn btn-primary modal-cta-link" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="ph ph-github-logo"></i>
+                        View Code
+                    </a>
+                    <a id="modal-live" href="#" class="btn btn-secondary modal-cta-link" target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="ph ph-arrow-square-out"></i>
+                        Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
